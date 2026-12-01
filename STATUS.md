@@ -21,7 +21,7 @@ Ide: seminggu dalam miniatur — banjir prompt, dua kali konteks ter-reset, satu
 ## Repo & commit
 
 - Repo: https://github.com/rismzz/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f (PUBLIC)
-- Commit final: PLACEHOLDER_SHA
+- Commit final: a27d4e503988f3a8688d97164916eb1822427e1a (commit yang menambahkan STATUS.md; remote HEAD setelah commit SHA-stamp ini — lihat laporan builder)
 - `.makefun/owner.json` sudah ada: {"wallet":"GpjYmQrta6MUx3Xbg3WiBRnXzfUpcPWJV4SnXWGQuzux"}
 - README mengikuti template resmi (3 badge live make.fun + footer referral `?ref=aa4mcy45`); LICENSE MIT dengan baris SPDX.
 - About repo terverifikasi: homepage https://make.fun/bounty/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f + topic makefun.
